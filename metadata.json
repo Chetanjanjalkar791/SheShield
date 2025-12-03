@@ -1,0 +1,9 @@
+{
+  "name": "SheShield",
+  "description": "A context-aware women's safety application prototype featuring Smart SOS, AI Risk Assessment, and Emergency Response simulation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
